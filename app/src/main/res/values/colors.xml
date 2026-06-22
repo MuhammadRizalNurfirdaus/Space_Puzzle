@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="space_deep_dark">#FF0A0A2E</color>
+    <color name="space_dark">#FF121240</color>
+    <color name="space_medium">#FF1A1A5E</color>
+    <color name="space_nebula">#FF2D1B69</color>
+    <color name="space_purple">#FF6C63FF</color>
+    <color name="space_cyan">#FF00E5FF</color>
+    <color name="space_green">#FF00FF88</color>
+    <color name="space_gold">#FFFFD700</color>
+    <color name="space_white">#FFE8E8FF</color>
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+</resources>

@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <style name="Theme.Space_Puzzle" parent="android:Theme.Material.NoActionBar">
+        <item name="android:colorBackground">@color/space_deep_dark</item>
+        <item name="android:statusBarColor">@color/space_deep_dark</item>
+        <item name="android:navigationBarColor">@color/space_deep_dark</item>
+    </style>
+</resources>
